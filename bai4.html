@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Số đầu tiên trong dãy fibonacci chia hết cho 5.</title>
+</head>
+<body>
+<script>
+    let so1 = 0, so2 = 1;
+    let soTimThay = null;
+
+  while (true) {
+      let soTiepTheo = so1 + so2;
+      if (soTiepTheo % 5 === 0) {
+          soTimThay = soTiepTheo;
+          break;
+      }
+      so1 = so2;
+      so2 = soTiepTheo
+  }
+    document.write("Số Fibonacci đầu tiên chia hết cho 5 là: " + soTimThay);
+</script>
+</body>
+</html>

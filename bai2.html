@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nhiệt Độ</title>
+</head>
+<body>
+<script>
+    let nhietDo;
+    do {
+        nhietDo = parseFloat(prompt("Nhập nhiệt độ hiện tại:"));
+        if (nhietDo > 100) {
+            alert("Nhiệt độ quá cao, giảm xuống!");
+        } else if (nhietDo < 20) {
+            alert("Nhiệt độ quá thấp, tăng lên!");
+        }
+    } while (nhietDo > 100 || nhietDo < 20);
+
+    alert("Nhiệt độ đã ở mức bình thường: " + nhietDo + "°C");
+</script>
+
+</body>
+</html>
